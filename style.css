@@ -1,0 +1,201 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Poppins-Bold.ttf", sans-serif;
+}
+
+.left-side-container {
+    width: 20%;
+    height: 100vh;
+    background-color: #f44336;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+}
+
+.title-3 {
+    color: white;
+    margin-top: 120px;
+    margin-left: 30px;
+    font-size: 1.5rem;
+}
+
+.list {
+    margin-left: 30px;
+    margin-top: 70px;
+    color: white;
+    font-size: 18px;
+    list-style-type: none;
+}
+
+.link {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+    padding: 10px;
+    display: block;
+}
+
+.link:hover {
+    background-color: white;
+    color: black;
+    width: 94%;
+    cursor: pointer;
+}
+
+.right-side-container {
+    width: 70%;
+    margin-left: 25%;
+    margin-right: 5%;
+}
+
+.title-1 {
+    margin-top: 120px;
+    font-size: 4rem;
+}
+
+.red-block {
+    margin-top: 20px;
+}
+
+.red-block> .title-2 {
+font-size: 3rem;
+color: #f44336;
+}
+
+.red-block .red-line {
+width: 60px;
+height: 10px;
+background-color: #f44336;
+margin-top: 20px;
+border-radius: 5px;
+}
+
+.designers-blocks { 
+    margin-top: 15px; 
+    display: flex; 
+} 
+ 
+.designer-block { 
+    width: 34%; 
+    margin-right: 14px; 
+    background-color: #f1f1f1; 
+} 
+ 
+.designer-block img { 
+    width: 100%; 
+    filter: grayscale(80%); 
+} 
+ 
+.designer-block h2 { 
+    font-weight: 400; 
+} 
+ 
+.designer { 
+    margin: 10px 0px; 
+    opacity: 0.7; 
+}
+
+.imges {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.img {
+    width: 400px;
+    margin: 16px 0px 6px;
+}
+
+.services-text {
+    margin: 16px 0px;
+    font-size: 16px;
+}
+
+.tables-blocks { 
+    display: flex; 
+    width: 100%; 
+} 
+ 
+.table-block { 
+    width: 50%; 
+} 
+ 
+.table { 
+    list-style-type: none; 
+    margin-top: 50px; 
+    text-align: center; 
+    padding: 16px; 
+} 
+ 
+.table .basic { 
+    font-size: 24px; 
+    background-color: #616161; 
+    padding: 32px 16px; 
+} 
+ 
+.button { 
+    background-color: white; 
+    padding: 12px 24px; 
+    border: none; 
+} 
+ 
+.button:hover { 
+    color: white; 
+    background-color: #000; 
+    cursor: pointer; 
+} 
+.pro { 
+    font-size: 24px; 
+    background-color: #f44336; 
+    padding: 32px 16px; 
+} 
+ 
+.sign-up { 
+    background-color: #f44336; 
+    color: white; 
+    padding: 12px 24px; 
+    border: none; 
+} 
+ 
+.sign-up:hover { 
+    background-color: #000; 
+    cursor: pointer; 
+} 
+ 
+.value { 
+    font-size: 30px; 
+    font-weight: 300; 
+} 
+ 
+.room { 
+    font-weight: 300; 
+} 
+ 
+.list-2 { 
+    background-color: #f1f1f1; 
+    padding: 16px; 
+} 
+ 
+.input { 
+    width: 100%; 
+    padding: 8px; 
+    
+} 
+ 
+.message { 
+    background-color: #f44336; 
+    color: white; 
+    width: 100%; 
+    text-align: center; 
+    padding: 12px 24px; 
+    margin: 0 0 16px; 
+    border: none; 
+} 
+ 
+.message:hover { 
+    color: black; 
+    background-color: #f2f2f2; 
+    cursor: pointer; 
+}
